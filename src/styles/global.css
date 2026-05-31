@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #f5efe6;
+  --color-cream-light: #faf7f2;
+  --color-cream-dark: #ede5d8;
+
+  --color-brown-500: #8b7355;
+  --color-brown-600: #7a6548;
+  --color-brown-700: #5c4a3a;
+  --color-brown-800: #4a3c2e;
+
+  --color-dusty: #d4c5b5;
+  --color-dusty-light: #e8ddd0;
+
+  --font-serif: 'DM Serif Display', serif;
+  --font-sans: 'Inter', sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-cream);
+    font-family: var(--font-sans);
+    color: var(--color-brown-700);
+  }
+}
+
+@layer utilities {
+  .clip-blob {
+    clip-path: url(#blobClip);
+  }
+  .clip-blob-about {
+    clip-path: url(#blobClipAbout);
+  }
+}
